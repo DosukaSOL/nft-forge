@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "11111111-2222-3333-4444-555555555555",
+  "name": "Demo Cats",
+  "symbol": "DCAT",
+  "descriptionTemplate": "A pixel cat from the Demo Cats collection. #{n}",
+  "supply": 8,
+  "canvas": { "width": 64, "height": 64 },
+  "output": {
+    "format": "png",
+    "quality": 90,
+    "naming": { "kind": "zero-padded", "start": 1, "width": 3 }
+  },
+  "categories": [
+    {
+      "id": "bg",
+      "name": "Background",
+      "zIndex": 0,
+      "optional": false,
+      "variants": [
+        { "id": "blue", "name": "Blue", "rarity": { "label": "Common", "weight": 7 }, "assetPath": "assets/bg/blue.png", "approved": true },
+        { "id": "gold", "name": "Gold", "rarity": { "label": "Rare",   "weight": 1 }, "assetPath": "assets/bg/gold.png", "approved": true }
+      ]
+    },
+    {
+      "id": "body",
+      "name": "Body",
+      "zIndex": 1,
+      "optional": false,
+      "variants": [
+        { "id": "tabby", "name": "Tabby", "rarity": { "label": "Common", "weight": 1 }, "assetPath": "assets/body/tabby.png", "approved": true }
+      ]
+    },
+    {
+      "id": "hat",
+      "name": "Hat",
+      "zIndex": 2,
+      "optional": true,
+      "variants": [
+        { "id": "cap",   "name": "Cap",   "rarity": { "label": "Common",    "weight": 5 }, "assetPath": "assets/hat/cap.png",   "approved": true },
+        { "id": "crown", "name": "Crown", "rarity": { "label": "Legendary", "weight": 1 }, "assetPath": "assets/hat/crown.png", "approved": true }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "kind": "conflict",
+      "a": { "categoryId": "bg",  "variantId": "gold" },
+      "b": { "categoryId": "hat", "variantId": "crown" },
+      "reason": "Too much shine."
+    },
+    {
+      "kind": "maxUsage",
+      "target": { "categoryId": "hat", "variantId": "crown" },
+      "max": 2
+    }
+  ],
+  "seed": "demo-seed-v1",
+  "createdAt": "2026-01-01T00:00:00.000Z",
+  "updatedAt": "2026-01-01T00:00:00.000Z"
+}

@@ -1,0 +1,58 @@
+# --- Secrets ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# --- Node ---
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.npm/
+.yarn/
+
+# --- Build outputs ---
+dist/
+build/
+out/
+.cache/
+*.tsbuildinfo
+
+# --- Tauri / Rust ---
+src-tauri/target/
+src-tauri/gen/
+target/
+
+# --- Generated NFT assets / projects ---
+projects/
+generated/
+exports/
+output/
+.tmp/
+*.tmp
+.cache-images/
+
+# --- Logs ---
+logs/
+*.log
+
+# --- OS junk ---
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# --- IDE ---
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.shared.json
+.idea/
+*.iml
+
+# --- Coverage ---
+coverage/
+.nyc_output/
